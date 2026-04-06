@@ -1,0 +1,5 @@
+{
+  "name": "Finance System Backend",
+  "description": "A robust financial management system with role-based access control, analytics, and record management built with Express, SQLite, and Sequelize.",
+  "requestFramePermissions": []
+}
